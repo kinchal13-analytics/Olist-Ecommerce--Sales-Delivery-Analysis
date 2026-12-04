@@ -30,9 +30,9 @@ In this project, I analyzed the **Brazilian E-Commerce Public Dataset by Olist**
 2. **Logistics & Delivery Bottlenecks:**
    * Overall On-Time Delivery rate is **91.89%**, while **8.11%** of orders experienced delays.
    * The average delivery time is **12.5 days**. Orders shipped within the same state took an average of **7.9 days**, whereas interstate shipments took **15.1 days**.
-   * <img width="1038" height="596" alt="WhatsApp Image 2026-12-04 at 1 51 47 PM" src="https://github.com/user-attachments/assets/ee1e5176-609d-4974-95f7-54eeb21946e4" />
+   *<img width="1042" height="588" alt="WhatsApp Image 2026-12-04 at 1 51 48 PM" src="https://github.com/user-attachments/assets/8a748eed-1213-4c8b-9c3b-750c0a1b8770" />
 
-   * 
+     
 
 3. **Impact on Customer Satisfaction:**
    * The overall average customer review score is **4.09 / 5.0** across **99,224** reviews.
