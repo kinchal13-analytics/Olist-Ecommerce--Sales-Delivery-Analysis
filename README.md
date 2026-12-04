@@ -39,6 +39,9 @@ In this project, I analyzed the **Brazilian E-Commerce Public Dataset by Olist**
    * Delivery speed directly impacts ratings: on-time orders received an average rating of **4.29 stars**, while late deliveries dropped sharply to **2.27 stars**.
 
 ---
+<img width="1043" height="600" alt="WhatsApp Image 2026-12-04 at 1 51 48 PM" src="https://github.com/user-attachments/assets/42171e75-dbe1-479c-ac7a-0fd2429c10ac" />
+
+
 
 
 
