@@ -18,7 +18,7 @@ In this project, I analyzed the **Brazilian E-Commerce Public Dataset by Olist**
 ## Key Business Insights
 1. **Sales & Revenue Performance:**
    * Total Orders analyzed: **99,441** (with **96,478** successfully delivered).
-   * Total Revenue generated: **$15.84M** with an Average Order Value (AOV) of **$159.33**.
+   * Total Revenue generated: **R$15.84M** with an Average Order Value (AOV) of **R$159.33**.
    * **Credit Card** is the most preferred payment method (**73.9%**), followed by Boleto (**19.0%**).
    * <img width="1038" height="596" alt="WhatsApp Image 2026-12-04 at 1 51 47 PM" src="https://github.com/user-attachments/assets/d08f4ffe-a925-440e-8c9b-7204f8a3a3a3" />
 
