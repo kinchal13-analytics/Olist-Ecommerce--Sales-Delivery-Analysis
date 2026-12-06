@@ -13,9 +13,6 @@ In this project, I analyzed the **Brazilian E-Commerce Public Dataset by Olist**
 
 ## Files in This Repository
 * `olist_data_cleaning.py` — Complete Python script used for cleaning, merging, and preparing the dataset.
-* `olist_cleaned_powerbi.csv` — Processed and cleaned sample dataset ready for Power BI reporting.
-* `Olist_PowerBI_Complete_Charts.pdf` — 3-page interactive Power BI dashboard report covering Sales, Logistics, and Customer Reviews.
-
 ---
 
 ## Key Business Insights
