@@ -1,71 +1,66 @@
 import pandas as pd
 import numpy as np
+from google.colab import files
 
-orders = pd.read_csv('olist_orders_dataset.csv')
-items = pd.read_csv('olist_order_items_dataset.csv')
-products = pd.read_csv('olist_products_dataset.csv')
-customers = pd.read_csv('olist_customers_dataset.csv')
-sellers = pd.read_csv('olist_sellers_dataset.csv')
-reviews = pd.read_csv('olist_order_reviews_dataset.csv')
-payments = pd.read_csv('olist_order_payments_dataset.csv')
-category_trans = pd.read_csv('product_category_name_translation.csv')
+# 1. LOAD FILES
+orders = pd.read_csv("olist_orders_dataset.csv")
+items = pd.read_csv("olist_order_items_dataset.csv")
+payments = pd.read_csv("olist_order_payments_dataset.csv")
+reviews = pd.read_csv("olist_order_reviews_dataset.csv")
+customers = pd.read_csv("olist_customers_dataset.csv")
+products = pd.read_csv("olist_products_dataset.csv")
+sellers = pd.read_csv("olist_sellers_dataset.csv")
+geo = pd.read_csv("olist_geolocation_dataset.csv")
+cat_trans = pd.read_csv("product_category_name_translation.csv")
 
-print("Orders shape:", orders.shape)
-print("Items shape:", items.shape)
-
-orders = orders[orders['order_status'] == 'delivered'].copy()
-
+# 2. Orders Table Cleaning & Delivery Metrics
 date_cols = [
-    'order_purchase_timestamp',
-    'order_approved_at',
-    'order_delivered_carrier_date',
-    'order_delivered_customer_date',
+    'order_purchase_timestamp', 'order_approved_at',
+    'order_delivered_carrier_date', 'order_delivered_customer_date',
     'order_estimated_delivery_date'
 ]
-
 for col in date_cols:
     orders[col] = pd.to_datetime(orders[col])
 
 orders['delivery_days'] = (orders['order_delivered_customer_date'] - orders['order_purchase_timestamp']).dt.days
-orders['delay_days'] = (orders['order_delivered_customer_date'] - orders['order_estimated_delivery_date']).dt.days
-orders['is_late'] = np.where(orders['delay_days'] > 0, 1, 0)
+orders['estimated_days'] = (orders['order_estimated_delivery_date'] - orders['order_purchase_timestamp']).dt.days
+orders['is_late'] = np.where(orders['order_delivered_customer_date'] > orders['order_estimated_delivery_date'], 1, 0)
 
-print("Late delivery percentage:", round(orders['is_late'].mean() * 100, 2), "%")
+# 3. Products Cleaning (Missing Values Fill)
+products['product_category_name'] = products['product_category_name'].fillna('Unknown')
+num_cols = ['product_weight_g', 'product_length_cm', 'product_height_cm', 'product_width_cm']
+for col in num_cols:
+    products[col] = products[col].fillna(products[col].median())
 
-products = products.merge(category_trans, on='product_category_name', how='left')
-products['product_category_name_english'] = products['product_category_name_english'].fillna('others')
+# 4. 9th Table (Category Translation) Cleaning
+cat_trans = cat_trans.drop_duplicates().dropna()
 
-df = orders.merge(items, on='order_id', how='inner')
-df = df.merge(products[['product_id', 'product_category_name_english', 'product_weight_g']], on='product_id', how='left')
-df = df.merge(customers[['customer_id', 'customer_city', 'customer_state']], on='customer_id', how='left')
-df = df.merge(sellers[['seller_id', 'seller_city', 'seller_state']], on='seller_id', how='left')
-
-reviews_clean = reviews.groupby('order_id', as_index=False)['review_score'].mean()
-df = df.merge(reviews_clean, on='order_id', how='left')
-
-payments_clean = payments.groupby('order_id', as_index=False).agg({
-    'payment_value': 'sum',
-    'payment_type': 'first'
+# 5. REMOVE Geolocation Duplicates 
+geo_clean = geo.groupby('geolocation_zip_code_prefix', as_index=False).agg({
+    'geolocation_lat': 'mean',
+    'geolocation_lng': 'mean',
+    'geolocation_city': 'first',
+    'geolocation_state': 'first'
 })
-df = df.merge(payments_clean, on='order_id', how='left')
 
-df['total_order_value'] = df['price'] + df['freight_value']
-df['delivery_type'] = np.where(df['customer_state'] == df['seller_state'], 'Same State', 'Interstate')
+# 6.  Revmove duplicate order_id in review
+reviews_clean = reviews.sort_values('review_creation_date').drop_duplicates('order_id', keep='last')
 
-conditions = [
-    df['review_score'] >= 4,
-    df['review_score'] == 3,
-    df['review_score'] < 3
-]
-choices = ['Positive', 'Neutral', 'Negative']
-df['review_sentiment'] = np.select(conditions, choices, default='No Review')
+# 7. clean 9 csv file saveing
+clean_files = {
+    "clean_orders.csv": orders,
+    "clean_order_items.csv": items,
+    "clean_payments.csv": payments,
+    "clean_reviews.csv": reviews_clean,
+    "clean_customers.csv": customers,
+    "clean_products.csv": products,
+    "clean_sellers.csv": sellers,
+    "clean_geolocation.csv": geo_clean,
+    "clean_category_translation.csv": cat_trans
+}
 
-df = df.dropna(subset=['delivery_days', 'product_weight_g', 'customer_state', 'seller_state']).copy()
-df = df.drop_duplicates()
+for filename, df in clean_files.items():
+    df.to_csv(filename, index=False)
+    files.download(filename)
 
-print("Final cleaned dataset shape:", df.shape)
-print("Average Review Score (On-time vs Late):")
-print(df.groupby('is_late')['review_score'].mean().round(2))
-
-df.to_csv('olist_cleaned_powerbi.csv', index=False)
-print("Cleaned file saved successfully!")
+print("files cleaned and download succesfully completed")
