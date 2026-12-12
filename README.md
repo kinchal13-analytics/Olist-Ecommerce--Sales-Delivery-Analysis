@@ -7,9 +7,11 @@ An interactive, 3-page Power BI analytics dashboard built on the Olist Brazilian
 
 
 Page 1: Overview — Customer Acquisition & Geographic Reach
-"C:\Users\kinch\OneDrive\Pictures\Screenshots\Screenshot (20).png"
- 
-Page 2: Revenue & Products — Sales & Category Performance
+https://1drv.ms/i/c/b0dc47a87e09cd82/IQAaDF8UiRsQQr19W7VEnXjRAStMqvUW49ArQq2hs85sTQQ?e=Ppwofn
+
+
+
+page 2: Revenue & Products — Sales & Category Performance
 "C:\Users\kinch\OneDrive\Pictures\Screenshots\Screenshot (21).png"
 
 Page 3: Review & Sellers — Customer Satisfaction & Seller Performance
