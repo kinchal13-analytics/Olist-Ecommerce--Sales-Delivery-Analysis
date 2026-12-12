@@ -19,23 +19,23 @@ Page 3: Review & Sellers — Customer Satisfaction & Seller Performance
 
 https://1drv.ms/i/c/b0dc47a87e09cd82/IQAarv81YgRIRpOAeRuectK2AQ2Fe6rIZcra0fIv0bIvJLQ?e=YrKOyh
  
-## Key Business Insights
 
-## Key Business Insights
+## 📊 Key Business Insights
 
-1. **Geographic concentration:** São Paulo leads with R$5.96M (about 37% of R$16M revenue) and 42K customers. Together, SP, RJ and MG account for about 62% of revenue.
+1. 📍 **Geographic concentration:** São Paulo leads with **R$5.96M** (about 37% of R$16M revenue) and 42K customers. SP, RJ and MG together account for about 62% of revenue.
 
-2. **Payment behaviour:** Credit cards account for 75.24% of payments, followed by boleto (19.46%), voucher (3.8%) and debit card (1.5%). Single-installment payments are the most common.
+2. 💳 **Payment behaviour:** Credit cards account for **75.24%** of payments, followed by boleto (19.46%), voucher (3.8%) and debit card (1.5%).
 
-3. **Top categories:** Health & Beauty (about R$1.26M), Watches & Gifts (about R$1.2M) and Bed, Bath & Table (about R$1.04M) generate the most revenue.
+3. 🏆 **Top categories:** Health & Beauty (~**R$1.26M**), Watches & Gifts (~**R$1.2M**) and Bed, Bath & Table (~**R$1.04M**) lead revenue.
 
-4. **Freight cost:** Total freight is R$2.25M. Several furniture categories have high freight relative to their price, so their logistics costs are worth reviewing.
+4. 🚚 **Freight cost:** Total freight is **R$2.25M**. Several furniture categories have high freight relative to price.
 
-5. **Customer satisfaction:** The average review score is 4.09. About 77% of reviews are 4 or 5 stars, while about 15% are 1 or 2 stars.
+5. ⭐ **Customer satisfaction:** Average rating is **4.09/5**. About 77% of reviews are 4–5 stars, while about 15% are 1–2 stars.
 
-6. **Cross-selling opportunity:** Roughly 9 in 10 orders contain a single item, suggesting scope for product bundles and recommendations.
+6. 🛒 **Cross-selling opportunity:** Roughly 9 in 10 orders contain a single item, suggesting scope for product bundles.
 
-7. **Seller base:** The marketplace has 3,095 sellers, and São Paulo city leads seller revenue with about R$0.42M.
+7. 🏪 **Seller base:** There are **3,095 sellers**, and São Paulo city leads seller revenue with about **R$0.42M**.
+
 
 ## Tools & Methodology
 
