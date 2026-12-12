@@ -26,7 +26,7 @@ https://1drv.ms/i/c/b0dc47a87e09cd82/IQAarv81YgRIRpOAeRuectK2AQ2Fe6rIZcra0fIv0bI
 
 2. 💳 **Payment behaviour:** Credit cards account for **75.24%** of payments, followed by boleto (19.46%), voucher (3.8%) and debit card (1.5%).
 
-3. 🏆 **Top categories:** Health & Beauty (~**R$1.26M**), Watches & Gifts (~**R$1.2M**) and Bed, Bath & Table (~**R$1.04M**) lead revenue.
+3. 🏆 **Top categories:** Health & Beauty (**R$1.26M**), Watches & Gifts (**R$1.2M**) and Bed, Bath & Table (~**R$1.04M**) lead revenue.
 
 4. 🚚 **Freight cost:** Total freight is **R$2.25M**. Several furniture categories have high freight relative to price.
 
