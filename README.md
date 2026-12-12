@@ -7,20 +7,14 @@ An interactive, 3-page Power BI analytics dashboard built on the Olist Brazilian
 
 
 Page 1: Overview — Customer Acquisition & Geographic Reach
-
-• KPIs: 16M Total Revenue | 99K Total Orders | 160.99 Average Order Value (AOV) | 96.096K Unique Customers
-• Visuals: Monthly Customer Trend, Payment Installments Distribution, Leading States by Customer Base, Customer Geographic Map, and Orders by Payment Type.
-
+"C:\Users\kinch\OneDrive\Pictures\Screenshots\Screenshot (20).png"
+ 
 Page 2: Revenue & Products — Sales & Category Performance
-
-• KPIs: 2.25M Total Freight Cost | 120.65 Average Product Price | 32.951K Unique Products | 74 Product Categories
-• Visuals: Monthly Revenue Trend, Top 10 Product Categories by Revenue, Total Payment by State (Treemap), and Price vs. Freight Value by Category.
+"C:\Users\kinch\OneDrive\Pictures\Screenshots\Screenshot (21).png"
 
 Page 3: Review & Sellers — Customer Satisfaction & Seller Performance
-
-• KPIs: 4.09 / 5 Average Review Score | 98.114K Total Reviews | 113K Total Items Sold | 3.095K Active Sellers
-• Visuals: Customer Review Score Distribution, Monthly Review Trend, Single-Item vs. Multi-Item Orders, and Top Seller Cities by Revenue.
-
+"C:\Users\kinch\OneDrive\Pictures\Screenshots\Screenshot (22).png"
+ 
 ## Key Business Insights
 
 1. Strong Geographic Concentration (80/20 Rule):
